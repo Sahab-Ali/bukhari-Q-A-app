@@ -1,0 +1,9 @@
+streamlit
+pypdf
+langchain
+langchain-core
+langchain-community
+langchain-openai  # For OpenAI/OpenRouter Embeddings
+langchain-groq    # Critical for Groq LLM integration
+faiss-cpu
+python-dotenv
